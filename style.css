@@ -1,0 +1,342 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* header section */
+.container{
+    width: 85%;
+    margin: 0 auto;
+}
+.header{
+    height: 100vh;
+    background-image: url(images/header.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.nav{
+    background-color: white;
+    height: 60px;
+    box-shadow: 2px 4px 5px rgb(82, 80, 80);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 100;
+    
+}
+.nav .logo a{
+    text-decoration: none;
+    color: rgb(32, 28, 28);
+    font-size: 38px;
+    text-transform: uppercase;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+}
+.nav .logo{
+    float: left;
+    padding-top: 10px;
+}
+.nav .main_nav ul li a{
+    text-decoration: none;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: capitalize;
+    font-size: 15px;
+}
+.nav .main_nav ul{
+    list-style-type: none;
+}
+.nav .main_nav ul li{
+   float: left;
+    padding: 20px;
+}
+.nav ul li a:hover{
+    color: rgb(39, 111, 114);
+}
+.nav .main_nav{
+    float: right;
+}
+
+.clear{
+    clear: both;
+}
+
+/* hero section */
+
+.header .hero{
+    margin:auto;
+    padding-top: 120px;
+    text-align: center;
+}
+.header .hero h1{
+    font-size: 60px;
+    color: #f0e9e9;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-family: Arial, Helvetica, sans-serif;
+    letter-spacing: 1.1;
+}
+hr{
+    width: 50%;
+    margin: 20px auto;
+    border: solid 2px #0775b098;
+}
+.header .hero p{
+    color: rgb(232, 226, 226);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    margin-bottom: 60px;
+}
+.header .hero a{
+    text-decoration: none;
+    color: rgb(235, 226, 226);
+    padding: 10px 20px;
+    border: 2px solid  #0775b098;
+}
+.header .hero i{
+    color: white;
+    margin-top: 320px;
+}
+
+/* design section */
+.design{
+    text-align: center;
+    padding-top: 60px;
+    text-transform: capitalize;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #9b8a8a1f;
+    height: 400px;
+}
+.design h2{
+    font-size: 40px;
+    color: rgb(39, 53, 64);
+    font-weight: 400;
+}
+.design p{
+    color: rgba(116, 116, 114, 0.833);
+    margin: 30px 0;
+    font-weight: 200;
+    line-height: 1.7;
+}
+
+/* icons section */
+.icons{
+    padding: 70px 0;
+    text-transform: capitalize;
+}
+.icons .row{
+    width: 95%;
+    margin: auto;
+}
+.icons .icon {
+    width: 30%;
+    text-align: center;
+    float: left;
+}
+.icons .icon img{
+  width: 80px;
+}
+.icons .icon h3{
+     color: rgb(38, 56, 70);
+     margin-top: 20px;
+}
+.icons .icon p{
+     color: rgba(69, 69, 67, 0.989);
+     margin: 15px 60px;
+     line-height: 1.5;
+}
+
+/* gallery section */
+.gallery{
+    background-color: #9b8a8a1f;
+    margin-top: 30px;
+    padding-top: 60px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.gallery h2{
+    font-size: 40px;
+    color: rgb(39, 53, 64);
+    font-weight: 400;
+    text-align: center;
+}
+.gallery p{
+     color: rgba(116, 116, 114, 0.833);
+    margin: 20px 0 60px 0;
+    font-weight: 200;
+    text-align: center;
+}
+
+.gallery .images1 .item{
+    width: 31%;
+    float: left;
+    margin: 1%;
+    position: relative;
+}
+.gallery .images2 .item{
+    width: 31%;
+    float: left;
+    margin:1%;
+}
+.gallery .images1 img{
+    width: 100%;
+}
+.gallery .images2 img{
+    width: 100%;
+}
+.overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    background-color:rgba(20, 154, 216, 0.669);
+    text-align: center;
+    opacity: 0;
+}
+.item:hover .overlay{
+    opacity: 1;
+}
+.overlay i{
+    color: white;
+    font-size: 20px;
+    margin: 140px 0;
+    padding: 10px 30px 10px 10px;
+   background-color: rgb(12, 147, 210);
+
+}
+
+/* contact section */
+.contact{
+    background-image: url(images/way.jpg);
+    background-size:cover;
+    background-position: center;
+    height: 650px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: capitalize;
+    padding: 40px 0;
+    position: relative;
+}
+.contact .over-form{
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    background-color: rgba(45, 57, 80, 0.726);
+}
+.contact .form-info{
+    text-align: center;
+    margin-top: 100px;
+}
+.contact  .form-info h2{
+    font-size: 40px;
+    font-weight: 500;
+    text-transform: capitalize;
+    color: #f0e9e9;
+
+}
+.contact .form-info p{
+    font-size: 16px;
+     color: rgba(184, 184, 174, 0.833);
+     margin: 20px 0;
+}
+.contact .form-contact{
+    margin: 40px 0;
+    text-align: center;
+}
+.contact form .input{
+    width: 650px;
+    padding: 15px;
+    margin-bottom: 16px;
+    background: transparent;
+    border: 2px solid rgb(88, 79, 79);
+    outline: none;
+    color: white;
+}
+.contact form .input::placeholder{
+    text-transform: capitalize;
+}
+
+.contact span{
+    padding: 10px 0;
+    padding-right:300px ;
+    color: rgb(189, 185, 185);
+    font-size: 15px;
+}
+span input{
+    margin-right: 10px;
+}
+form .button{
+    padding: 10px 40px;
+    margin-left: 50px;
+    background: transparent;
+    color: white;
+    font-size: 15px;
+    border: 2px solid #0775b098;
+}
+
+/* footer section */
+.footer{
+    background-color: #f0e9e9;
+    height: 60px;
+}
+.footer span{
+    font-size: 16px;
+    color: rgb(138, 132, 132);
+}
+.footer a{
+    color: white;
+    float: right;
+    padding: 8px;
+    margin-top: 10px;
+    margin-left: 10px;
+    background-color: #0b71a9;
+}
+
+
+/* Responsive */
+@media (max-width:730px) {
+    .nav{
+        height: 110px;
+        text-align: center;
+    }
+    .main_nav ul li{
+        width: 20%;
+    }
+    .header{
+        padding-top: 20px;
+    }
+    .header .hero h1{
+        font-size: 55px;
+    }
+    .header .hero p{
+        line-height: 1.6;
+    }
+    .icons .icon{
+        float: none;
+        width: 100%;
+    }
+    h2{
+        font-size: 35px;
+    }
+    .gallery .images1 .item{
+        float: none;
+        width: 80%;
+        margin: auto;
+        padding-bottom: 10px;
+    }
+    .gallery .images2 .item{
+        float: none;
+        width: 80%;
+        margin: auto;
+        padding-bottom: 10px;
+    }
+    .contact .form-contact .input{
+        width: 85%;
+    }
+    .contact .form-contact span{
+        padding-right: 20px;
+        
+    }
+}
